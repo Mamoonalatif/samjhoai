@@ -37,7 +37,8 @@ def create_app(shop: Shop | None = None, token: str | None = None) -> FastAPI:
         rows = "".join(
             f"<form method=post action=/refund><b>{escape(o)}</b> {s} "
             f"<input type=hidden name=key value='{token}'><input type=hidden name=order value='{escape(o)}'>"
-            "<button name=do value=approve>Approve</button><button name=do value=reject>Reject</button></form>"
+            "<button name=do value=approve>Approve</button>"
+            f"<button name=do value=reject>Reject</button></form>"
             for o, s in shop.refunds.items())
         waiting = "".join(f"<li>{escape(h['message'])} — {escape(h['why'])}</li>" for h in shop.handovers)
         return (f"<!doctype html><meta charset=utf-8>{STYLE}<h1>Refunds</h1>{rows}"
