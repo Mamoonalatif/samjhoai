@@ -6,6 +6,16 @@ A support agent for Roman Urdu + English messages. It answers from policy text, 
 files complaints, queues refunds for staff approval, and hands over when unsure. **The shop and all
 messages are synthetic.**
 
+## Screenshots
+
+![Chat with the demo shop](docs/chat.png)
+
+The chat from `samjhoai serve`, on the made-up demo shop.
+
+![Staff page with a pending refund and a handover](docs/staff.png)
+
+The staff page: refunds wait for a person, and handed-over messages are listed.
+
 ## Problem
 
 Customers mix languages and spell Roman Urdu however they like. A wrong action (cancelling the wrong
