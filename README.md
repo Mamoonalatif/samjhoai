@@ -1,5 +1,7 @@
 # SamjhoAI
 
+![SamjhoAI, with its mascot Samjhu](docs/banner.svg)
+
 [![CI](https://github.com/Mamoonalatif/samjhoai/actions/workflows/ci.yml/badge.svg)](https://github.com/Mamoonalatif/samjhoai/actions/workflows/ci.yml)
 
 A support agent for Roman Urdu + English messages. It answers from policy text, checks and cancels orders,
@@ -10,7 +12,7 @@ messages are synthetic.**
 
 ![Chat with the demo shop](docs/chat.png)
 
-The chat from `samjhoai serve`, on the made-up demo shop.
+The chat from `samjhoai serve`, on the made-up demo shop. Under each reply is what the agent understood.
 
 ![Staff page with a pending refund and a handover](docs/staff.png)
 
