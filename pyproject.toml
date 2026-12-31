@@ -12,7 +12,7 @@ requires-python = ">=3.10"
 dependencies = ["numpy", "scikit-learn"]
 
 [project.optional-dependencies]
-web = ["fastapi", "uvicorn"]
+web = ["fastapi", "uvicorn", "python-multipart"]
 dev = ["pytest", "ruff", "httpx"]
 
 [project.scripts]

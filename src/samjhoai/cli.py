@@ -21,7 +21,13 @@ def main(argv: list[str] | None = None) -> None:
 
         shop = Shop()
         print("Synthetic shop. Orders 1001-1003. Empty line to quit.")
-        while message := input("> ").strip():
+        while True:
+            try:
+                message = input("> ").strip()
+            except (EOFError, KeyboardInterrupt):
+                break
+            if not message:
+                break
             print(shop.handle(message)["reply"])
     else:
         import uvicorn
