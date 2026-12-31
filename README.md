@@ -1,5 +1,7 @@
 # SamjhoAI
 
+[![CI](https://github.com/Mamoonalatif/samjhoai/actions/workflows/ci.yml/badge.svg)](https://github.com/Mamoonalatif/samjhoai/actions/workflows/ci.yml)
+
 A support agent for Roman Urdu + English messages. It answers from policy text, checks and cancels orders,
 files complaints, queues refunds for staff approval, and hands over when unsure. **The shop and all
 messages are synthetic.**
